@@ -31,9 +31,6 @@ declare -rx COMOUT_ATMOS_WMO="${COMOUT}/${RUN}.${PDY}/${cyc}/products/atmos/wmo"
 if [[ ! -d "${COMOUT_ATMOS_BUFR}" ]]; then
     mkdir -p "${COMOUT_ATMOS_BUFR}"
 fi
-if [[ ! -d "${COMOUT_ATMOS_GEMPAK}" ]]; then
-    mkdir -p "${COMOUT_ATMOS_GEMPAK}"
-fi
 if [[ ! -d "${COMOUT_ATMOS_WMO}" ]]; then
     mkdir -p "${COMOUT_ATMOS_WMO}"
 fi
